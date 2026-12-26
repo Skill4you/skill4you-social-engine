@@ -1,0 +1,82 @@
+[
+  {
+    "title": "What does a reliable AI coding agent need before saying “done”?",
+    "category": "Reliability",
+    "body": "A confident answer is not evidence that a task is complete. For coding work, my checklist starts with the actual change, a named test, the checked revision, and any remaining blockers. Which signal do you trust most: tests, a reproducible demo, a diff review, or deployment evidence? What would you add to this checklist?",
+    "platform": "Reddit",
+    "destination": "r/AIAgentLab",
+    "sources": "https://github.com/Skill4you/agentos-proofguard",
+    "affiliation": "I am part of the Skill4you project.",
+    "planned_at": ""
+  },
+  {
+    "title": "Why should an AI agent stop after an identical failed retry?",
+    "category": "Failure recovery",
+    "body": "If a command failed and nothing relevant changed, blindly running it again can waste time. A better experiment changes one input, records the hypothesis and compares the outcome. Temporary network failures can warrant a deliberate retry. How do you distinguish a real retry from a loop?",
+    "platform": "Reddit",
+    "destination": "r/AIAgentLab",
+    "sources": "https://github.com/Skill4you/agentos-proofguard",
+    "affiliation": "I am part of the Skill4you project.",
+    "planned_at": ""
+  },
+  {
+    "title": "Does a passing test still count after your agent edits the code?",
+    "category": "Testing",
+    "body": "Imagine a test passes, then the agent changes a configuration file. Is the old test result still sufficient? A useful workflow links evidence to a specific set of inputs and reruns the appropriate checks when those inputs change. What kinds of edits should invalidate your project's evidence?",
+    "platform": "Reddit",
+    "destination": "r/AIAgentLab",
+    "sources": "https://github.com/Skill4you/agentos-proofguard",
+    "affiliation": "I am part of the Skill4you project.",
+    "planned_at": ""
+  },
+  {
+    "title": "What belongs in an AI agent's project memory?",
+    "category": "Memory",
+    "body": "I would keep durable decisions, constraints, known failures and handoff notes rather than every conversational detail. That creates a smaller, reviewable record and makes stale assumptions easier to spot. What do you keep out of agent memory, and what must never be forgotten?",
+    "platform": "Reddit",
+    "destination": "r/AIAgentLab",
+    "sources": "https://github.com/Skill4you/agentos-proofguard",
+    "affiliation": "I am part of the Skill4you project.",
+    "planned_at": ""
+  },
+  {
+    "title": "How can an AI agent use fewer tokens without losing quality?",
+    "category": "Token economy",
+    "body": "One practical experiment is to give the agent only the files and project decisions needed for the next task, then compare the results with a full-context run. Measure token use and quality separately; a shorter prompt is not automatically better. Have you found a useful way to measure this in your own workflow?",
+    "platform": "Reddit",
+    "destination": "r/AIAgentLab",
+    "sources": "https://github.com/Skill4you/agentos-proofguard",
+    "affiliation": "I am part of the Skill4you project.",
+    "planned_at": ""
+  },
+  {
+    "title": "Should AI agent tools require human approval before external actions?",
+    "category": "Safety",
+    "body": "Approving a draft is different from authorizing the exact action that sends it to another service. A workflow can keep generation, review and delivery separate, with a clear receipt for the outcome. Which actions should always need explicit human review in your projects?",
+    "platform": "Reddit",
+    "destination": "r/AIAgentLab",
+    "sources": "https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy",
+    "affiliation": "",
+    "planned_at": ""
+  },
+  {
+    "title": "What is the smallest reproducible demo for an AI agent tool?",
+    "category": "Benchmarks",
+    "body": "A good demo should show an initial state, a deliberate action, and a measurable outcome that another developer can repeat. It should also show what the tool cannot establish. What makes you trust a demo in a GitHub README rather than treating it as marketing?",
+    "platform": "Reddit",
+    "destination": "r/AIAgentLab",
+    "sources": "https://github.com/Skill4you/agentos-proofguard",
+    "affiliation": "I am part of the Skill4you project.",
+    "planned_at": ""
+  },
+  {
+    "title": "How would you design a useful community FAQ about AI agents?",
+    "category": "Community",
+    "body": "A durable FAQ can separate a canonical answer, caveats, references and the last review date. Instead of recycling the same question, the community can improve the answer when evidence changes. Which recurring agent question deserves a well-maintained FAQ first?",
+    "platform": "Reddit",
+    "destination": "r/AIAgentLab",
+    "sources": "https://support.reddithelp.com/hc/en-us/articles/15484443169556-Scheduled-and-Recurring-Posts",
+    "affiliation": "",
+    "planned_at": ""
+  }
+]
