@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.social-engine/
+.proofguard/
+*.sqlite*
+exports/
