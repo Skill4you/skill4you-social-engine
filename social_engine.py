@@ -10,6 +10,7 @@ import secrets
 import sqlite3
 import sys
 import unicodedata
+from contextlib import contextmanager
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
@@ -95,10 +96,15 @@ class Queue:
                 status TEXT NOT NULL CHECK(status IN ('draft','approved','exported')),
                 approved_hash TEXT, reviewed_at TEXT, exported_at TEXT)""")
 
+    @contextmanager
     def connect(self):
         c = sqlite3.connect(self.path, timeout=5)
         c.row_factory = sqlite3.Row
-        return c
+        try:
+            with c:
+                yield c
+        finally:
+            c.close()
 
     @staticmethod
     def unpack(row):
