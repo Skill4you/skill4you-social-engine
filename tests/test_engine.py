@@ -1,4 +1,5 @@
 import json
+import sqlite3
 import tempfile
 import threading
 import unittest
@@ -24,6 +25,13 @@ class QueueTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.q = Queue(Path(self.temp.name) / "queue.sqlite3")
+
+    def test_connection_is_closed_even_on_error(self):
+        with self.assertRaises(RuntimeError):
+            with self.q.connect() as conn:
+                raise RuntimeError("abort")
+        with self.assertRaises(sqlite3.ProgrammingError):
+            conn.execute("SELECT 1")
 
     def test_create_and_persist(self):
         i = self.q.save(draft())
