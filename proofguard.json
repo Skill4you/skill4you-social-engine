@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "required": ["tests", "demo"],
+  "checks": {
+    "tests": {"argv": ["python", "-m", "unittest", "discover", "-s", "tests", "-v"], "timeout_seconds": 120},
+    "demo": {"argv": ["python", "examples/demo.py"], "timeout_seconds": 60}
+  }
+}
